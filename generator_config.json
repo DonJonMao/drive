@@ -1,0 +1,46 @@
+{
+  "generators": [
+    {
+      "id": "GEN001",
+      "name": "发电机1",
+      "power_kw": 100,
+      "type": "柴油发电机",
+      "available": true
+    },
+    {
+      "id": "GEN002",
+      "name": "发电机2",
+      "power_kw": 150,
+      "type": "柴油发电机",
+      "available": true
+    },
+    {
+      "id": "GEN003",
+      "name": "发电机3",
+      "power_kw": 200,
+      "type": "柴油发电机",
+      "available": true
+    },
+    {
+      "id": "GEN004",
+      "name": "发电机4",
+      "power_kw": 80,
+      "type": "柴油发电机",
+      "available": true
+    },
+    {
+      "id": "GEN005",
+      "name": "发电机5",
+      "power_kw": 120,
+      "type": "柴油发电机",
+      "available": true
+    },
+    {
+      "id": "GEN006",
+      "name": "发电机6",
+      "power_kw": 180,
+      "type": "柴油发电机",
+      "available": true
+    }
+  ]
+}

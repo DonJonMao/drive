@@ -1,0 +1,20 @@
+{
+  "api_key": "test_key",
+  "origin": "116.397428,39.90923",
+  "data_centers": [
+    {
+      "name": "数据中心A",
+      "level": 1,
+      "coordinates": "116.407428,39.91923",
+      "backup_time": 30,
+      "load_kw": 100
+    },
+    {
+      "name": "数据中心B", 
+      "level": 2,
+      "coordinates": "116.417428,39.92923",
+      "backup_time": 45,
+      "load_kw": 150
+    }
+  ]
+}
